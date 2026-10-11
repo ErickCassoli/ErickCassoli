@@ -70,6 +70,17 @@ Projeto em Python para batalhas por turno (PvP/PvE) com foco em **organização 
 
 ---
 
+## 🎲 Ferramentas para RPG
+
+Também desenvolvo ferramentas para preparação e condução de mesas presenciais:
+
+| Projeto | O que oferece |
+|---|---|
+| [DaggerHub](https://github.com/ErickCassoli/DaggerHub) | Criação de blocos de adversários para Daggerheart, com exportação em PNG, PDF e JSON |
+| [PresenceVTT](https://github.com/ErickCassoli/PresenceVTT) | Apresentação de mapas em TV/projetor, com névoa controlada pelo mestre; fork do Evermist |
+
+---
+
 ## 🛠️ Tecnologias & Ferramentas
 
 <div align="center">
