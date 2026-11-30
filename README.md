@@ -1,6 +1,8 @@
-![Erick Cassoli · @ErickCassoli. Rustfy turns a Python AST into native Rust via PyO3 and caches the extension.](assets/underground-cover.svg)
+![Erick Cassoli · @ErickCassoli, with an EC monogram in ASCII. Rustfy turns a Python AST into native Rust via PyO3 and caches the extension.](assets/ascii-cover.svg)
 
 AI & systems engineer working with **Rust / Python**, autonomous AI agents, quantitative trading on **XAUUSD / MT5**, and in-person **Daggerheart** tools.
+
+**Stack** · Rust / PyO3 · Python / FastAPI · TypeScript / React · MQL5
 
 ## [Rustfy](https://github.com/ErickCassoli/rustfy)
 

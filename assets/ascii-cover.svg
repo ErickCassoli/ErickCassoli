@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="340" viewBox="0 0 760 340" role="img" aria-labelledby="title">
-  <title id="title">Erick Cassoli · @ErickCassoli. Rustfy flow: Python AST, native Rust with PyO3, persistent cache.</title>
+  <title id="title">Erick Cassoli · @ErickCassoli. EC monogram in ASCII. Rustfy flow: Python AST, native Rust with PyO3, persistent cache.</title>
   <defs>
     <pattern id="riso" width="6" height="6" patternUnits="userSpaceOnUse">
       <circle cx="1" cy="1" r="1" fill="#E4C9FF"/>
@@ -27,6 +27,20 @@
   </g>
   <path fill="#120A1B" d="M456 166h35v3h-35zM256 203h66v2h-66z"/>
   <path fill="#D5ABFF" d="M522 124h57l-8 3h-50zm-4 72h112l-8 4H515z"/>
+
+  <g aria-hidden="true">
+    <path fill="#190E24" d="m557 56 181-8-11 163-179 11 12-38-10-5z"/>
+    <path fill="none" stroke="#DBAAFF" stroke-width="2" d="m562 56 158-7m-170 172 173-10"/>
+    <g fill="#EAD4FF" font-family="Consolas, Liberation Mono, monospace" font-weight="700" font-size="23">
+      <text x="569" y="81">##### .####</text>
+      <text x="569" y="101">#.... ##...</text>
+      <text x="569" y="121">#.... #....</text>
+      <text x="569" y="141" fill="#C487FF">####. #....</text>
+      <text x="569" y="161">#.... #....</text>
+      <text x="569" y="181">#.... ##...</text>
+      <text x="569" y="201">##### .####</text>
+    </g>
+  </g>
 
   <path fill="#EADBFB" d="M28 255h704l-10 52H185l-26 6H22z"/>
   <path fill="#863CCF" d="M24 303h700l-1 4H23z"/>
