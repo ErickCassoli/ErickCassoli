@@ -1,4 +1,7 @@
-![Erick Cassoli, with an EC ASCII monogram and the Rustfy workflow from Python AST to Rust with PyO3 and the extension cache.](assets/protocol-cover.svg)
+<picture>
+  <source media="(prefers-reduced-motion: no-preference)" srcset="assets/protocol-cover.svg">
+  <img src="assets/signal-cover.svg" alt="Erick Cassoli, with an EC ASCII monogram and the Rustfy workflow from Python AST to Rust with PyO3 and the extension cache.">
+</picture>
 
 `BACKEND DEVELOPER` · `AI & SYSTEMS ENGINEERING`
 
@@ -11,13 +14,17 @@ identity:
   name: Erick Cassoli
   alias: ErickCassoli
   role: Backend Developer
-  education: Systems Analysis and Development
+  education: >-
+    Systems Analysis and Development
   country: Brazil
 
 focus:
-  - Artificial intelligence and autonomous agents
-  - Backend architecture and systems programming
-  - Performance engineering and quantitative trading
+  - Artificial intelligence
+  - Autonomous agents
+  - Backend architecture
+  - Systems programming
+  - Performance engineering
+  - Quantitative trading
 ```
 
 I build backend systems and automate workflows. My projects span native Rust
@@ -55,7 +62,12 @@ candle closes. Median of five warm calls on Windows 11.
 
 ### FILE_002 · [PresenceVTT](https://github.com/ErickCassoli/PresenceVTT)
 
-[![PresenceVTT: watch the GM reveal a map on the players' display.](assets/protocol-presence.svg)](https://raw.githubusercontent.com/ErickCassoli/PresenceVTT/main/assets/reveal.gif)
+<a href="https://raw.githubusercontent.com/ErickCassoli/PresenceVTT/main/assets/reveal.gif">
+<picture>
+  <source media="(prefers-reduced-motion: no-preference)" srcset="assets/protocol-presence.svg">
+  <img src="assets/signal-presence.svg" alt="PresenceVTT: watch the GM reveal a map on the players' display.">
+</picture>
+</a>
 
 An in-person virtual tabletop with a private GM screen and a separate player
 display. The GM controls which parts of the map the table can see.
@@ -76,7 +88,12 @@ Build Daggerheart adversaries and export their stat blocks as PNG, PDF, or JSON.
 
 ### FILE_004 · [English IA](https://github.com/ErickCassoli/English-IA)
 
-[![English IA: start with Docker. Example correction from “I go yesterday” to “I went yesterday.”](assets/protocol-english.svg)](https://github.com/ErickCassoli/English-IA#quick-start-with-docker)
+<a href="https://github.com/ErickCassoli/English-IA#quick-start-with-docker">
+<picture>
+  <source media="(prefers-reduced-motion: no-preference)" srcset="assets/protocol-english.svg">
+  <img src="assets/signal-english.svg" alt="English IA: start with Docker. Example correction from “I go yesterday” to “I went yesterday.”">
+</picture>
+</a>
 
 Practice English conversation with AI and get corrections in context.
 [Start locally with Docker](https://github.com/ErickCassoli/English-IA#quick-start-with-docker).
