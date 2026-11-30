@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="590" viewBox="0 0 900 590" role="img" aria-labelledby="title desc">
+<title id="title">Erick Cassoli · Personnel file</title>
+<desc id="desc">AI and systems engineer in Sorocaba, Brazil. Rustfy, autonomous agents, quantitative trading and in-person Daggerheart tools.</desc>
+<defs>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0v24" fill="none" stroke="#405763" stroke-opacity=".24"/></pattern>
+  <pattern id="fine" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M12 0H0v12" fill="none" stroke="#76e6d5" stroke-opacity=".15" stroke-width=".8"/></pattern>
+  <linearGradient id="panel" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#111c23"/><stop offset=".59" stop-color="#070b10"/><stop offset="1" stop-color="#0b1118"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#76e6d5" stop-opacity=".19"/><stop offset="1" stop-color="#76e6d5" stop-opacity="0"/></radialGradient>
+  <clipPath id="shell"><path d="M 15 1 H 885 L 899 15 V 575 L 885 589 H 15 L 1 575 V 15 Z"/></clipPath>
+</defs>
+<style>
+text{font-family:"Cascadia Mono","SFMono-Regular",Consolas,"Liberation Mono",monospace;fill:#e1edf1}
+.meta{fill:#76e6d5;font-size:14px;font-weight:700;letter-spacing:1.25px}
+.faint{fill:#a7b9c2;font-size:13px;letter-spacing:.65px}
+.tag{fill:#afc2cd;font-size:12px;font-weight:700;letter-spacing:1.2px}
+.value{fill:#e1edf1;font-size:16px}.body{fill:#c1d1d9;font-size:16px}
+.major{fill:#f0f6f7;font-size:27px;font-weight:700;letter-spacing:-.65px}
+.wire{stroke:#76e6d5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.tone{fill:#76e6d5}.detail{fill:none;stroke:#445d69;stroke-width:1}
+</style>
+<g clip-path="url(#shell)">
+  <path d="M 15 1 H 885 L 899 15 V 575 L 885 589 H 15 L 1 575 V 15 Z" fill="url(#panel)"/>
+  <path d="M 15 1 H 885 L 899 15 V 575 L 885 589 H 15 L 1 575 V 15 Z" fill="url(#grid)" opacity=".63"/>
+<text x="42" y="47" class="meta" >01 // PERSONNEL FILE</text>
+<text x="858" y="47" class="faint" text-anchor="end">FILE NO. EC-1014 // REV 4</text>
+<path d="M42 69H858" stroke="#3b5560"/>
+<text x="41" y="151" class="" style="font-size:59px;font-weight:800;letter-spacing:-2.7px">ERICK CASSOLI</text>
+<text x="44" y="190" class="body" style="font-size:19px">@ErickCassoli · Sorocaba, BR</text>
+<path d="M42 222H524V338H42Z" fill="#0c1920" fill-opacity=".83" stroke="#314b58"/>
+<path d="M42 260h482M42 299h482M135 222v116" stroke="#314b58"/>
+<text x="56" y="246" class="tag" >ROLE</text>
+<text x="149" y="246" class="value" >AI &amp; SYSTEMS ENGINEER</text>
+<text x="56" y="285" class="tag" >FOCUS</text>
+<text x="149" y="285" class="value" style="font-size:14px">RUST / PYTHON · QUANT TRADING · TABLETOP VTT</text>
+<text x="56" y="324" class="tag" >STATUS</text>
+<circle cx="154" cy="319" r="3.8" fill="#a6ed8c"/>
+<text x="169" y="324" class="" style="fill:#a6ed8c;font-size:15px;font-weight:700">OPERATIONAL</text>
+<text x="44" y="379" class="body" >I build Rustfy, a Rust compiler for Python loops.</text>
+<text x="44" y="405" class="body" >I work on autonomous agents and quantitative</text>
+<text x="44" y="431" class="body" >XAUUSD research on MT5. I build PresenceVTT</text>
+<text x="44" y="457" class="body" >for in-person Daggerheart games.</text>
+<g aria-hidden="true">
+  <path d="M550 91H841L862 112V463l-20 20H550Z" fill="#08141b" stroke="#334f5b"/>
+  <path d="M550 91H841L862 112V463l-20 20H550Z" fill="url(#fine)"/>
+  <ellipse cx="707" cy="269" rx="145" ry="168" fill="url(#glow)"/>
+  <path d="M569 210H843M706 111V365M610 133l192 154M802 133L610 287" class="detail" stroke-dasharray="3 6"/>
+  <circle cx="706" cy="210" r="92" class="wire" stroke-opacity=".50"/>
+  <circle cx="706" cy="210" r="66" class="wire" stroke-opacity=".35"/>
+  <circle cx="706" cy="210" r="37" class="wire" stroke-opacity=".52"/>
+  <path d="M706 210l66-65a92 92 0 0 1 26 65Z" fill="#76e6d5" fill-opacity=".14"/>
+  <path d="M706 210l66-65M695 210h22m-11-11v22 M700 108h12 M700 312h12 M604 204v12 M808 204v12" class="wire"/>
+  <circle cx="755" cy="172" r="5" fill="#76e6d5"/><circle cx="755" cy="172" r="11" class="wire" stroke-opacity=".58"/>
+  <path d="M567 337h32l15-19 16 10 22-39 19 4 16-26 20 11 19-32 22 5 26-35 14 4 27-25h27" fill="none" stroke="#f6bd67" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M569 355h271M569 387h271M569 420h271M569 450h271" class="detail" stroke-dasharray="2 6" opacity=".7"/>
+  <path d="M598 461h44m-37 7h24m208-17v13m-6-6h12" stroke="#587580" fill="none"/>
+  <path d="M747 304l53 30 12 59-38 56-67 1-39-55 12-62Z" fill="#0a1720" stroke="#76e6d5" stroke-width="1.8"/>
+  <path d="M747 304l-22 60-45-31m120 1-31 30-22-60m22 60 43 29-51 20 13 36m-37-36-30 37m-39-55 57-31 12 49-69-18m57-31h44l-8 49h-24m0 0 10 33m14-33-14 33m22-82 5 85" class="wire" stroke-opacity=".7"/>
+  <path d="M725 364h44l-8 49h-24Z" fill="#76e6d5" fill-opacity=".13"/>
+  <circle cx="747" cy="304" r="3" class="tone"/><circle cx="725" cy="364" r="3" class="tone"/><circle cx="769" cy="364" r="3" class="tone"/>
+  <path d="M557 114v-15h15 M841 474h12v-15" class="wire" stroke-width="2"/>
+</g>
+<path d="M1 504h898v85H1Z" fill="#0a171d"/><path d="M1 504h898" stroke="#35525e"/>
+<text x="42" y="533" class="meta" >BRIEFING TOPICS · ASK ME ABOUT</text>
+<text x="42" y="565" class="meta" >▸</text><text x="60" y="565" class="value" >RUST &amp; PYO3</text>
+<text x="202" y="565" class="meta" >▸</text><text x="220" y="565" class="value" >AI AGENTS</text>
+<text x="339" y="565" class="meta" >▸</text><text x="357" y="565" class="value" >QUANT TRADING</text>
+<text x="522" y="565" class="meta" >▸</text><text x="540" y="565" class="value" >VTT &amp; RPG TECH</text>
+<text x="712" y="565" class="meta" >▸</text><text x="730" y="565" class="value" >FULLSTACK</text>
+</g>
+<path d="M 15 1 H 885 L 899 15 V 575 L 885 589 H 15 L 1 575 V 15 Z" fill="none" stroke="#36505b" stroke-width="1.5"/>
+<path d="M1 31V15L15 1h27 M899 559v16l-14 14h-27" fill="none" stroke="#76e6d5" stroke-width="2"/>
+</svg>
