@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="340" viewBox="0 0 760 340" role="img" aria-labelledby="title">
+  <title id="title">Erick Cassoli · @ErickCassoli. Rustfy flow: Python AST, native Rust with PyO3, persistent cache.</title>
+  <defs>
+    <pattern id="riso" width="6" height="6" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#E4C9FF"/>
+    </pattern>
+    <pattern id="paper" width="21" height="17" patternUnits="userSpaceOnUse">
+      <path d="M1 2h2m10 5h1m-5 8h2m7-4h1" stroke="#F5EDFF" opacity=".2"/>
+    </pattern>
+  </defs>
+
+  <path fill="#120A1B" d="M0 0h760v340H0z"/>
+  <path fill="url(#paper)" d="M0 0h760v340H0z"/>
+  <path fill="#35174C" d="M526 0h234v340H421l82-104-30-9 65-61-48-13 46-53-76 7z"/>
+  <path fill="url(#riso)" opacity=".42" d="M609 0h151v225l-117-42 28-40-87-18 43-48-53-13zM0 257l172-19-67 56H0z"/>
+  <path fill="#B570FF" d="M632 0h128v35l-172 22zm112 61 16-8v180l-52 5zM0 0h371l-36 6H0z"/>
+  <path fill="#F5EDFF" opacity=".9" d="m695 19 55-8-1 8-56 7zM0 224h141l-26 5H0z"/>
+  <path d="m526 48 195-20m-173 9 68-7m-17 156 151-18m-91 34 91-11m-123-87 95-11m-95 19 34-4" fill="none" stroke="#DDABFF" stroke-width="2" opacity=".65"/>
+
+  <g fill="#BD82FF" font-family="Consolas, Liberation Mono, monospace" font-size="27" font-weight="700">
+    <text x="31" y="47">@ErickCassoli</text>
+  </g>
+  <g font-family="Arial Black, Arial, sans-serif" font-weight="900" letter-spacing="-3">
+    <path fill="#692EA0" d="M36 126h411l-12 17H30zm-6 76h502l-13 12H24z"/>
+    <text x="25" y="134" fill="#F5EDFF" font-size="94">ERICK</text>
+    <text x="23" y="220" fill="#F5EDFF" font-size="105">CASSOLI</text>
+  </g>
+  <path fill="#120A1B" d="M456 166h35v3h-35zM256 203h66v2h-66z"/>
+  <path fill="#D5ABFF" d="M522 124h57l-8 3h-50zm-4 72h112l-8 4H515z"/>
+
+  <path fill="#EADBFB" d="M28 255h704l-10 52H185l-26 6H22z"/>
+  <path fill="#863CCF" d="M24 303h700l-1 4H23z"/>
+  <g fill="#251234" font-family="Consolas, Liberation Mono, monospace" font-size="27" font-weight="700">
+    <text x="42" y="289">Rustfy</text>
+    <text x="178" y="289">Python AST</text>
+    <text x="376" y="289">Rust / PyO3</text>
+    <text x="612" y="289">Cache</text>
+  </g>
+  <path d="M146 280h19m-7-7 7 7-7 7m178-7h25m-7-7 7 7-7 7m211-7h29m-7-7 7 7-7 7" fill="none" stroke="#7138A4" stroke-width="3"/>
+</svg>

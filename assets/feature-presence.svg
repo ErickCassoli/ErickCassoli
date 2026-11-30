@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="220" viewBox="0 0 760 220" role="img" aria-labelledby="title">
+  <title id="title">PresenceVTT · GM screen → player TV · Watch the demo</title>
+  <defs>
+    <pattern id="grain" width="7" height="7" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#D39CFF"/>
+    </pattern>
+  </defs>
+  <path fill="#130B1D" d="M0 0h760v220H0z"/>
+  <path fill="#352047" d="M463 0h297v220H426l49-68-21-11 36-47-28-4 32-45-57 8z"/>
+  <path fill="url(#grain)" opacity=".47" d="M551 0h209v41l-146-8zM642 176l118-37v81H568zM0 7l194-7-19 10H0z"/>
+  <path fill="#D39CFF" d="M0 0h426l-19 4H0zm0 98h33v3H0zm374 8h58l-9 4h-49zM670 216l90-14v18h-90z"/>
+  <path fill="#F3EBFF" opacity=".42" d="m488 26 179-14-14 4-166 13zm36 174 182-13-12 4-174 11z"/>
+  <text x="27" y="76" font-family="Arial Black, Arial, sans-serif" font-size="57" font-weight="900" letter-spacing="-1.4" fill="#F3EBFF">PresenceVTT</text>
+  <text x="30" y="118" font-family="Consolas, Liberation Mono, monospace" font-size="29" font-weight="700" fill="#E4CEFF">GM screen → player TV</text>
+  <path fill="#D39CFF" d="M27 152h370l-14 43H23z"/>
+  <text x="39" y="181" fill="#130B1D" font-family="Consolas, Liberation Mono, monospace" font-size="27" font-weight="700">Watch the demo →</text>
+  <g transform="translate(480 17)" font-family="Consolas, Liberation Mono, monospace" font-weight="700">
+    <path d="M1 42h137v101H1zm113 23h143v102H114z" fill="#10091A" stroke="#F3EBFF" stroke-width="3"/>
+    <path d="M9 50h121v85H9zm114 24h125v84H123z" fill="#3B2450"/>
+    <path d="M9 72h121m-121 23h121m-121 22h121M38 50v85m30-85v85m29-85v85m26 9h125m-125-23h125m-125-23h125m-95-24v84m29-84v84m30-84v84" stroke="#8154A4"/>
+    <path d="M11 105 34 93l16 10 30-33 23 10 24-17v70H11zm113 37 28-16 18 10 31-27 19 10 27-13v50H124z" fill="#BB80F4"/>
+    <path d="M122 74h126v24l-22 9-26-7-30 23-17-13-31 17z" fill="#190F24" opacity=".94"/>
+    <path d="M37 154h54m67 25h56m-28-11v11M65 143v11m-12-128h155m-9-7 9 7-9 7" fill="none" stroke="#D39CFF" stroke-width="3"/>
+  </g>
+</svg>
