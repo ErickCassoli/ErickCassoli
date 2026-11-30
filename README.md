@@ -7,7 +7,9 @@
 
 ## 01 // Identity
 
-![](assets/protocol-identity.svg)
+<picture>
+  <img src="assets/protocol-identity.svg" alt="">
+</picture>
 
 ```yaml
 identity:
@@ -35,7 +37,9 @@ digital tools for tabletop RPGs.
 
 ## 02 // Tech Arsenal
 
-![](assets/protocol-stack.svg)
+<picture>
+  <img src="assets/protocol-stack.svg" alt="">
+</picture>
 
 - **Languages** · Rust, Python, TypeScript, MQL5
 - **Frameworks and runtimes** · FastAPI, Node.js, React, PyO3
@@ -100,7 +104,9 @@ Practice English conversation with AI and get corrections in context.
 
 ## 04 // Research Interests
 
-![](assets/protocol-research.svg)
+<picture>
+  <img src="assets/protocol-research.svg" alt="">
+</picture>
 
 - **AI and security** · Autonomous agents, AI security, and cybersecurity
 - **Native execution** · Python/Rust integration and performance
@@ -109,7 +115,9 @@ Practice English conversation with AI and get corrections in context.
 
 ## 05 // Public Activity
 
-![](assets/protocol-activity.svg)
+<picture>
+  <img src="assets/protocol-activity.svg" alt="">
+</picture>
 
 [![Public repositories on GitHub](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FErickCassoli&query=%24.public_repos&label=Public%20repositories&style=flat-square&labelColor=181818&color=741BC3)](https://github.com/ErickCassoli?tab=repositories)
 
@@ -118,7 +126,9 @@ See the contribution calendar and activity timeline in the
 
 ## 06 // Establish Connection
 
-![](assets/protocol-connect.svg)
+<picture>
+  <img src="assets/protocol-connect.svg" alt="">
+</picture>
 
 Interested in AI, open source, systems engineering, or intelligent automation?
 [Browse my public repositories](https://github.com/ErickCassoli?tab=repositories) or
