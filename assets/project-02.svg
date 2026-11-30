@@ -2,49 +2,54 @@
 <title id="title">OP-02 // PRESENCEVTT</title>
 <desc id="desc">In-Person Virtual Tabletop Engine Run the table from a GM console. Show players a clean spectator map. JAVASCRIPT / ELECTRON / CANVAS 2D / VTT</desc>
 <defs>
-  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0v24" fill="none" stroke="#405763" stroke-opacity=".24"/></pattern>
-  <pattern id="fine" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M12 0H0v12" fill="none" stroke="#8df4dc" stroke-opacity=".15" stroke-width=".8"/></pattern>
-  <linearGradient id="panel" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#111c23"/><stop offset=".59" stop-color="#070b10"/><stop offset="1" stop-color="#0b1118"/></linearGradient>
-  <radialGradient id="glow"><stop stop-color="#8df4dc" stop-opacity=".19"/><stop offset="1" stop-color="#8df4dc" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0v24" fill="none" stroke="#5b426d" stroke-opacity=".24"/></pattern>
+  <pattern id="fine" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M12 0H0v12" fill="none" stroke="#bd90ff" stroke-opacity=".15" stroke-width=".8"/></pattern>
+  <linearGradient id="panel" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#1c1128"/><stop offset=".59" stop-color="#090611"/><stop offset="1" stop-color="#10091a"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#bd90ff" stop-opacity=".19"/><stop offset="1" stop-color="#bd90ff" stop-opacity="0"/></radialGradient>
+  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 .5H4" stroke="#d8b9ff" stroke-opacity=".06"/></pattern>
+  <pattern id="grain" width="17" height="13" patternUnits="userSpaceOnUse"><circle cx="2" cy="4" r=".55" fill="#e4bfff" opacity=".19"/><circle cx="11" cy="8" r=".35" fill="#de9fff" opacity=".15"/><circle cx="14" cy="2" r=".45" fill="#977adb" opacity=".21"/></pattern>
   <clipPath id="shell"><path d="M 15 1 H 425 L 439 15 V 645 L 425 659 H 15 L 1 645 V 15 Z"/></clipPath>
 </defs>
 <style>
-text{font-family:"Cascadia Mono","SFMono-Regular",Consolas,"Liberation Mono",monospace;fill:#e1edf1}
-.meta{fill:#8df4dc;font-size:14px;font-weight:700;letter-spacing:1.25px}
-.faint{fill:#a7b9c2;font-size:13px;letter-spacing:.65px}
-.tag{fill:#afc2cd;font-size:12px;font-weight:700;letter-spacing:1.2px}
-.value{fill:#e1edf1;font-size:16px}.body{fill:#c1d1d9;font-size:16px}
-.major{fill:#f0f6f7;font-size:27px;font-weight:700;letter-spacing:-.65px}
-.wire{stroke:#8df4dc;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.tone{fill:#8df4dc}.detail{fill:none;stroke:#445d69;stroke-width:1}
+text{font-family:"Cascadia Mono","SFMono-Regular",Consolas,"Liberation Mono",monospace;fill:#f1e4fb}
+.meta{fill:#bd90ff;font-size:14px;font-weight:700;letter-spacing:1.25px}
+.faint{fill:#bdaacc;font-size:13px;letter-spacing:.65px}
+.tag{fill:#c6b2d7;font-size:12px;font-weight:700;letter-spacing:1.2px}
+.value{fill:#f1e4fb;font-size:16px}.body{fill:#dfcdee;font-size:16px}
+.major{fill:#fcf4ff;font-size:27px;font-weight:700;letter-spacing:-.65px}
+.wire{stroke:#bd90ff;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.tone{fill:#bd90ff}.detail{fill:none;stroke:#62497a;stroke-width:1}
 </style>
 <g clip-path="url(#shell)">
   <path d="M 15 1 H 425 L 439 15 V 645 L 425 659 H 15 L 1 645 V 15 Z" fill="url(#panel)"/>
   <path d="M 15 1 H 425 L 439 15 V 645 L 425 659 H 15 L 1 645 V 15 Z" fill="url(#grid)" opacity=".63"/>
-<path d="M27 44h369l17 17v219l-17 17H27Z" fill="#0b171e" stroke="#38515b"/>
+  <path d="M 15 1 H 425 L 439 15 V 645 L 425 659 H 15 L 1 645 V 15 Z" fill="url(#scan)"/>
+  <path d="M 15 1 H 425 L 439 15 V 645 L 425 659 H 15 L 1 645 V 15 Z" fill="url(#grain)" opacity=".62"/>
+<path d="M27 44h369l17 17v219l-17 17H27Z" fill="#160d24" stroke="#5f4080"/>
 <path d="M27 44h369l17 17v219l-17 17H27Z" fill="url(#fine)"/>
+<path d="M36 74h86m-73 4h129m156 191h67m-38 4h34" stroke="#bd79f2" stroke-opacity=".37" stroke-width="1" stroke-dasharray="14 8 4 9"/>
 <ellipse cx="221" cy="170" rx="184" ry="132" fill="url(#glow)"/>
-<path d="M220 97l128 66v26l-128 66-128-66v-26Z" fill="#0a141d" stroke="#4a777d" stroke-width="1.6"/>
-<path d="M220 87l128 66-128 66-128-66Z" fill="#203a3d" stroke="#8df4dc" stroke-width="1.8"/>
-<path d="M236,95.25L108,161.25" stroke="#80e3db" stroke-opacity=".26"/>
-<path d="M204,95.25L332,161.25" stroke="#80e3db" stroke-opacity=".26"/><path d="M252,103.5L124,169.5" stroke="#80e3db" stroke-opacity=".26"/>
-<path d="M188,103.5L316,169.5" stroke="#80e3db" stroke-opacity=".26"/><path d="M268,111.75L140,177.75" stroke="#80e3db" stroke-opacity=".26"/>
-<path d="M172,111.75L300,177.75" stroke="#80e3db" stroke-opacity=".26"/><path d="M284,120L156,186" stroke="#80e3db" stroke-opacity=".26"/>
-<path d="M156,120L284,186" stroke="#80e3db" stroke-opacity=".26"/><path d="M300,128.25L172,194.25" stroke="#80e3db" stroke-opacity=".26"/>
-<path d="M140,128.25L268,194.25" stroke="#80e3db" stroke-opacity=".26"/><path d="M316,136.5L188,202.5" stroke="#80e3db" stroke-opacity=".26"/>
-<path d="M124,136.5L252,202.5" stroke="#80e3db" stroke-opacity=".26"/><path d="M332,144.75L204,210.75" stroke="#80e3db" stroke-opacity=".26"/>
-<path d="M108,144.75L236,210.75" stroke="#80e3db" stroke-opacity=".26"/>
-<path d="M220 219v36m128-102v36m-256-36v36" stroke="#8df4dc" stroke-opacity=".7"/>
+<path d="M220 97l128 66v26l-128 66-128-66v-26Z" fill="#130b21" stroke="#745ba0" stroke-width="1.6"/>
+<path d="M220 87l128 66-128 66-128-66Z" fill="#2a1941" stroke="#bd90ff" stroke-width="1.8"/>
+<path d="M236,95.25L108,161.25" stroke="#ba88ff" stroke-opacity=".26"/>
+<path d="M204,95.25L332,161.25" stroke="#ba88ff" stroke-opacity=".26"/><path d="M252,103.5L124,169.5" stroke="#ba88ff" stroke-opacity=".26"/>
+<path d="M188,103.5L316,169.5" stroke="#ba88ff" stroke-opacity=".26"/><path d="M268,111.75L140,177.75" stroke="#ba88ff" stroke-opacity=".26"/>
+<path d="M172,111.75L300,177.75" stroke="#ba88ff" stroke-opacity=".26"/><path d="M284,120L156,186" stroke="#ba88ff" stroke-opacity=".26"/>
+<path d="M156,120L284,186" stroke="#ba88ff" stroke-opacity=".26"/><path d="M300,128.25L172,194.25" stroke="#ba88ff" stroke-opacity=".26"/>
+<path d="M140,128.25L268,194.25" stroke="#ba88ff" stroke-opacity=".26"/><path d="M316,136.5L188,202.5" stroke="#ba88ff" stroke-opacity=".26"/>
+<path d="M124,136.5L252,202.5" stroke="#ba88ff" stroke-opacity=".26"/><path d="M332,144.75L204,210.75" stroke="#ba88ff" stroke-opacity=".26"/>
+<path d="M108,144.75L236,210.75" stroke="#ba88ff" stroke-opacity=".26"/>
+<path d="M220 219v36m128-102v36m-256-36v36" stroke="#bd90ff" stroke-opacity=".7"/>
 <ellipse cx="222" cy="158" rx="49" ry="24" fill="none" class="wire" stroke-dasharray="3 4"/>
-<ellipse cx="222" cy="158" rx="21" ry="10" fill="#072831" stroke="#8df4dc" stroke-width="2"/>
-<path d="M204 157v-24c0-5 8-9 18-9s18 4 18 9v24c-5 8-32 8-36 0Z" fill="#315964" stroke="#8df4dc"/>
-<ellipse cx="222" cy="133" rx="18" ry="8" fill="#8df4dc" fill-opacity=".72"/>
-<path d="M146 130l18-10 18 10-2 13-16 8-16-8Z" fill="#162d36" stroke="#a0b9f1"/><path d="M146 130l18 10 18-10m-18 10v11" fill="none" stroke="#a0b9f1"/>
-<path d="M272 163l21-15 19 23-17 19-25-6Z" fill="#403328" stroke="#ffcd8e"/><path d="M293 148l-6 28 25-5m-25 5-15-13m15 13 8 14m-8-14-17 8" fill="none" stroke="#ffcd8e"/>
+<ellipse cx="222" cy="158" rx="21" ry="10" fill="#1d1031" stroke="#bd90ff" stroke-width="2"/>
+<path d="M204 157v-24c0-5 8-9 18-9s18 4 18 9v24c-5 8-32 8-36 0Z" fill="#4f296d" stroke="#bd90ff"/>
+<ellipse cx="222" cy="133" rx="18" ry="8" fill="#bd90ff" fill-opacity=".72"/>
+<path d="M146 130l18-10 18 10-2 13-16 8-16-8Z" fill="#24143c" stroke="#a9a0ff"/><path d="M146 130l18 10 18-10m-18 10v11" fill="none" stroke="#a9a0ff"/>
+<path d="M272 163l21-15 19 23-17 19-25-6Z" fill="#322044" stroke="#ebadfa"/><path d="M293 148l-6 28 25-5m-25 5-15-13m15 13 8 14m-8-14-17 8" fill="none" stroke="#ebadfa"/>
 <path d="M55 130v-25h30m272 0h28v25M55 213v25h30m272 0h28v-25" class="wire" stroke-opacity=".69"/>
 <path d="M34 61v-10h13m347 239h12v-12" class="wire" stroke-width="2"/>
 <text x="27" y="356" class="major" >OP-02 // PRESENCEVTT</text>
-<path d="M27 379H413" stroke="#425764"/>
+<path d="M27 379H413" stroke="#64477f"/>
 <text x="27" y="403" class="tag" >TYPE</text>
 <text x="27" y="427" class="value" >In-Person Virtual Tabletop Engine</text>
 <text x="27" y="475" class="tag" >OBJECTIVE</text>
@@ -52,9 +57,9 @@ text{font-family:"Cascadia Mono","SFMono-Regular",Consolas,"Liberation Mono",mon
 <text x="27" y="521" class="body" >Show players a clean spectator map.</text>
 <text x="27" y="551" class="tag" >EQUIPMENT</text>
 <text x="27" y="574" class="value" style="font-size:14px">JAVASCRIPT / ELECTRON / CANVAS 2D / VTT</text>
-<path d="M27 602h374l12 12v27H27Z" fill="#101d25" stroke="#3d5966"/>
+<path d="M27 602h374l12 12v27H27Z" fill="#211331" stroke="#654784"/>
 <text x="42" y="627" class="meta" >OPEN REPOSITORY ▸</text>
 </g>
-<path d="M 15 1 H 425 L 439 15 V 645 L 425 659 H 15 L 1 645 V 15 Z" fill="none" stroke="#36505b" stroke-width="1.5"/>
-<path d="M1 31V15L15 1h27 M439 629v16l-14 14h-27" fill="none" stroke="#8df4dc" stroke-width="2"/>
+<path d="M 15 1 H 425 L 439 15 V 645 L 425 659 H 15 L 1 645 V 15 Z" fill="none" stroke="#654385" stroke-width="1.5"/>
+<path d="M1 31V15L15 1h27 M439 629v16l-14 14h-27" fill="none" stroke="#bd90ff" stroke-width="2"/>
 </svg>
