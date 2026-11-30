@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="220" viewBox="0 0 760 220" role="img" aria-labelledby="title">
+  <title id="title">English IA · AI conversation practice · Start with Docker</title>
+  <defs>
+    <pattern id="glyphs" width="31" height="18" patternUnits="userSpaceOnUse">
+      <text x="0" y="7" fill="#B4B4B4" font-family="monospace" font-size="7">:. 01</text>
+      <text x="7" y="16" fill="#787878" font-family="monospace" font-size="6">1..</text>
+    </pattern>
+  </defs>
+  <path fill="#070707" d="M0 0h760v220H0z"/>
+  <path fill="none" stroke="#292929" d="M.5.5h759v219H.5z"/>
+  <path fill="#121212" d="M509 1h250v218H433l29-65h-12zm-75 218h55l-12-7h-51z"/>
+  <path fill="url(#glyphs)" opacity=".43" d="M525 1h234v55l-74-11-41 7-48-31zm111 183 123-26v61H526z"/>
+  <path d="M730 23a91 91 0 0 1 24 95m-84 77a88 88 0 0 0 55-28" fill="none" stroke="#8822E6" stroke-width="4"/>
+  <path d="M0 12h64m661 49h35m-19 127h19m-310 15h37" stroke="#9727FA" stroke-width="2"/>
+  <path d="M0 17h28m695 48h22m-282 132h35" stroke="#777777"/>
+  <text x="27" y="76" font-family="Arial Black, Arial, sans-serif" font-size="57" font-weight="900" letter-spacing="-1.4" fill="#F2F2F2">English IA</text>
+  <text x="30" y="118" font-family="Consolas, Liberation Mono, monospace" font-size="29" font-weight="700" fill="#D1D1D1">AI conversation practice</text>
+  <path fill="#151515" stroke="#616161" d="M27 152h370l-14 43H23z"/>
+  <path fill="#9727FA" d="M27 152h5l-4 43h-5z"/>
+  <text x="39" y="181" fill="#F2F2F2" font-family="Consolas, Liberation Mono, monospace" font-size="27" font-weight="700">Start with Docker →</text>
+  <g transform="translate(480 17)" font-family="Consolas, Liberation Mono, monospace" font-weight="700">
+    <path d="M9 28h205v52H65L47 94V80H9z" fill="#292929" stroke="#898989" stroke-width="2"/>
+    <text x="19" y="60" font-size="22" fill="#F2F2F2">I go yesterday.</text>
+    <path d="M47 103h216v55h-23v14l-15-14H47z" fill="#EAEAEA"/>
+    <text x="55" y="137" font-size="22" fill="#151515">I </text>
+    <text x="82" y="137" font-size="22" fill="#640EAB">went</text>
+    <text x="144" y="137" font-size="22" fill="#151515">yesterday.</text>
+    <path d="M81 143h53" stroke="#640EAB" stroke-width="2"/>
+  </g>
+</svg>
