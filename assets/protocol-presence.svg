@@ -1,5 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="220" viewBox="0 0 760 220" role="img" aria-labelledby="title">
   <title id="title">PresenceVTT · GM screen → player TV · Watch the demo</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .reveal-area { transform-box: fill-box; transform-origin: left center; animation: map-reveal 1.2s ease-out .3s both; }
+    }
+    @keyframes map-reveal {
+      from { transform: scaleX(0); }
+      to { transform: scaleX(1); }
+    }
+  </style>
   <defs>
     <pattern id="glyphs" width="31" height="18" patternUnits="userSpaceOnUse">
       <text x="0" y="7" fill="#B4B4B4" font-family="monospace" font-size="7">:. 01</text>
@@ -24,7 +33,7 @@
     <path d="M9 72h121m-121 23h121m-121 22h121M38 50v85m30-85v85m29-85v85m26 9h125m-125-23h125m-125-23h125m-95-24v84m29-84v84m30-84v84" stroke="#686868"/>
     <path d="M15 55h37v22h35V55h37v72H90v-20H54v20H15zm114 24h36v22h36V79h42v72h-36v-20h-36v20h-42z" fill="none" stroke="#E2E2E2" stroke-width="3"/>
     <path d="M124 76h123v80h-58v-49h-65z" fill="#0D0D0D" opacity=".96"/>
-    <path d="M128 105h60v46h-59z" fill="#A44BEA" opacity=".66"/>
+    <path class="reveal-area" d="M128 105h60v46h-59z" fill="#A44BEA" opacity=".66"/>
     <path d="M24 63h13v8H24zm73 0h11v8H97zm-73 46h13v8H24zm113 13h13v8h-13z" fill="#F2F2F2"/>
     <circle cx="68" cy="90" r="5" fill="#F2F2F2"/>
     <circle cx="159" cy="119" r="5" fill="#F2F2F2"/>

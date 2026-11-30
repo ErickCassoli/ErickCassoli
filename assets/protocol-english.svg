@@ -1,5 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="220" viewBox="0 0 760 220" role="img" aria-labelledby="title">
   <title id="title">English IA · AI conversation practice · Start with Docker</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .correction { animation: underline-correction .9s ease-out .4s both; }
+    }
+    @keyframes underline-correction {
+      from { stroke-dashoffset: 100; }
+      to { stroke-dashoffset: 0; }
+    }
+  </style>
   <defs>
     <pattern id="glyphs" width="31" height="18" patternUnits="userSpaceOnUse">
       <text x="0" y="7" fill="#B4B4B4" font-family="monospace" font-size="7">:. 01</text>
@@ -25,6 +34,6 @@
     <text x="55" y="137" font-size="22" fill="#151515">I </text>
     <text x="82" y="137" font-size="22" fill="#640EAB">went</text>
     <text x="144" y="137" font-size="22" fill="#151515">yesterday.</text>
-    <path d="M81 143h53" stroke="#640EAB" stroke-width="2"/>
+    <path class="correction" pathLength="100" stroke-dasharray="100 100" d="M81 143h53" stroke="#640EAB" stroke-width="2"/>
   </g>
 </svg>

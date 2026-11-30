@@ -1,39 +1,117 @@
-![Erick Cassoli · @ErickCassoli, with an EC monogram in ASCII. Rustfy turns a Python AST into native Rust via PyO3 and caches the extension.](assets/signal-cover.svg)
+![Erick Cassoli, with an EC ASCII monogram and the Rustfy workflow from Python AST to Rust with PyO3 and the extension cache.](assets/protocol-cover.svg)
 
-AI & systems engineer working with **Rust / Python**, autonomous AI agents, quantitative trading on **XAUUSD / MT5**, and in-person **Daggerheart** tools.
+`BACKEND DEVELOPER` · `AI & SYSTEMS ENGINEERING`
 
-**Stack** · Rust / PyO3 · Python / FastAPI · TypeScript / React · MQL5
+## 01 // Identity
 
-## [Rustfy](https://github.com/ErickCassoli/rustfy)
+![](assets/protocol-identity.svg)
 
-[![Rustfy: install the Python-to-Rust decorator. Measured 32.63× speedup on a trailing mean of 1 million closes on Windows 11.](assets/signal-rustfy.svg)](https://github.com/ErickCassoli/rustfy#install)
+```yaml
+identity:
+  name: Erick Cassoli
+  alias: ErickCassoli
+  role: Backend Developer
+  education: Systems Analysis and Development
+  country: Brazil
+
+focus:
+  - Artificial intelligence and autonomous agents
+  - Backend architecture and systems programming
+  - Performance engineering and quantitative trading
+```
+
+I build backend systems and automate workflows. My projects span native Rust
+extensions for Python, autonomous agents, algorithmic trading experiments, and
+digital tools for tabletop RPGs.
+
+> Understand the system. Rewrite the rules.
+
+## 02 // Tech Arsenal
+
+![](assets/protocol-stack.svg)
+
+- **Languages** · Rust, Python, TypeScript, MQL5
+- **Frameworks and runtimes** · FastAPI, Node.js, React, PyO3
+- **Infrastructure and development** · Docker, Git, GitHub Actions, MetaTrader 5
+- **AI and automation** · LLM integration, autonomous agents, multi-agent
+  orchestration, workflow automation, and human-in-the-loop design
+
+## 03 // Project Files
+
+### FILE_001 · [Rustfy](https://github.com/ErickCassoli/rustfy)
+
+[![Rustfy: install the Python-to-Rust decorator. The benchmark is 32.63× on a trailing mean over one million synthetic closes.](assets/signal-rustfy.svg)](https://github.com/ErickCassoli/rustfy#install)
+
+A decorator that translates supported Python ASTs to Rust, builds native
+extensions with PyO3, and caches the compiled result.
 
 [![Latest Rustfy release](https://img.shields.io/github/v/release/ErickCassoli/rustfy?style=flat-square&label=Latest%20release&labelColor=181818&color=741BC3)](https://github.com/ErickCassoli/rustfy/releases/latest)
-[![Rustfy CI on main](https://github.com/ErickCassoli/rustfy/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/ErickCassoli/rustfy/actions/workflows/ci.yml?query=branch%3Amain+event%3Apush)
+[![Rustfy native test status on main](https://github.com/ErickCassoli/rustfy/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/ErickCassoli/rustfy/actions/workflows/ci.yml?query=branch%3Amain+event%3Apush)
 
-[Install Rustfy](https://github.com/ErickCassoli/rustfy#install) · [Windows 11 benchmarks](https://github.com/ErickCassoli/rustfy#benchmarks)
+**32.63×** measured on a 100-period trailing mean over one million synthetic
+candle closes. Median of five warm calls on Windows 11.
 
-Measured **32.63×** on a 100-period trailing mean over one million candle closes (median of five warm calls).
+[Install Rustfy](https://github.com/ErickCassoli/rustfy#install) · [Benchmark methodology and results](https://github.com/ErickCassoli/rustfy#benchmarks)
 
-## [PresenceVTT](https://github.com/ErickCassoli/PresenceVTT)
+### FILE_002 · [PresenceVTT](https://github.com/ErickCassoli/PresenceVTT)
 
-[![PresenceVTT: watch how the game master reveals a map on the player's TV.](assets/signal-presence.svg)](https://raw.githubusercontent.com/ErickCassoli/PresenceVTT/main/assets/reveal.gif)
+[![PresenceVTT: watch the GM reveal a map on the players' display.](assets/protocol-presence.svg)](https://raw.githubusercontent.com/ErickCassoli/PresenceVTT/main/assets/reveal.gif)
+
+An in-person virtual tabletop with a private GM screen and a separate player
+display. The GM controls which parts of the map the table can see.
 
 <details>
-<summary>Play the fog-of-war demo here</summary>
+<summary>Play the fog-of-war demo</summary>
 
-![PresenceVTT demonstration. The GM reveals areas of a map on the player screen.](https://raw.githubusercontent.com/ErickCassoli/PresenceVTT/main/assets/reveal.gif)
+![PresenceVTT recording. The GM reveals sections of a map on the players' display.](https://raw.githubusercontent.com/ErickCassoli/PresenceVTT/main/assets/reveal.gif)
 
 </details>
 
-## [DaggerHub](https://github.com/ErickCassoli/DaggerHub)
+### FILE_003 · [DaggerHub](https://github.com/ErickCassoli/DaggerHub)
 
 [![DaggerHub: open the Daggerheart stat-block builder with PNG, PDF, and JSON export.](assets/signal-dagger.svg)](https://erickcassoli.github.io/DaggerHub/)
 
-[Open the Daggerheart stat-block builder](https://erickcassoli.github.io/DaggerHub/)
+Build Daggerheart adversaries and export their stat blocks as PNG, PDF, or JSON.
+[Open the builder](https://erickcassoli.github.io/DaggerHub/).
 
-## [English IA](https://github.com/ErickCassoli/English-IA)
+### FILE_004 · [English IA](https://github.com/ErickCassoli/English-IA)
 
-[![English IA: sample correction from “I go yesterday” to “I went yesterday.” Open the Docker guide.](assets/signal-english.svg)](https://github.com/ErickCassoli/English-IA#quick-start-with-docker)
+[![English IA: start with Docker. Example correction from “I go yesterday” to “I went yesterday.”](assets/protocol-english.svg)](https://github.com/ErickCassoli/English-IA#quick-start-with-docker)
 
-[Start locally with Docker](https://github.com/ErickCassoli/English-IA#quick-start-with-docker)
+Practice English conversation with AI and get corrections in context.
+[Start locally with Docker](https://github.com/ErickCassoli/English-IA#quick-start-with-docker).
+
+## 04 // Research Interests
+
+![](assets/protocol-research.svg)
+
+- **AI and security** · Autonomous agents, AI security, and cybersecurity
+- **Native execution** · Python/Rust integration and performance
+- **Automation** · Workflow orchestration and XAUUSD/MT5 experiments
+- **Interactive systems** · Digital tools for in-person tabletop play
+
+## 05 // Public Activity
+
+![](assets/protocol-activity.svg)
+
+[![Public repositories on GitHub](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FErickCassoli&query=%24.public_repos&label=Public%20repositories&style=flat-square&labelColor=181818&color=741BC3)](https://github.com/ErickCassoli?tab=repositories)
+
+See the contribution calendar and activity timeline in the
+[GitHub contribution section](https://github.com/ErickCassoli?tab=overview#js-contribution-activity-description).
+
+## 06 // Establish Connection
+
+![](assets/protocol-connect.svg)
+
+Interested in AI, open source, systems engineering, or intelligent automation?
+[Browse my public repositories](https://github.com/ErickCassoli?tab=repositories) or
+[start a conversation in Rustfy Issues](https://github.com/ErickCassoli/rustfy/issues).
+
+```text
+01000101 01000011
+[ END OF TRANSMISSION ]
+```
+
+**BUILD. BREAK. UNDERSTAND. REBUILD.**
+
+`MIDNIGHT_PROTOCOL // EC`
