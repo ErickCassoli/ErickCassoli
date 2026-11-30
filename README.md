@@ -135,10 +135,7 @@ Interested in AI, open source, systems engineering, or intelligent automation?
 [start a conversation in Rustfy Issues](https://github.com/ErickCassoli/rustfy/issues).
 
 ```text
-01000101 01000011
 [ END OF TRANSMISSION ]
 ```
 
 **BUILD. BREAK. UNDERSTAND. REBUILD.**
-
-`MIDNIGHT_PROTOCOL // EC`
