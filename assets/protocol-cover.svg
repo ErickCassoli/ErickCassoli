@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" role="img" aria-labelledby="title">
-  <title id="title">Erick Cassoli · @ErickCassoli. EC monogram in ASCII. Rustfy flow: Python AST, native Rust with PyO3, persistent cache.</title>
+  <title id="title">Erick Cassoli . EC monogram in ASCII. Rustfy flow: Python AST, native Rust with PyO3, persistent cache.</title>
   <style>
     @media (prefers-reduced-motion: no-preference) {
       .entry-arc { animation: arc-entry 2.5s cubic-bezier(.22,.61,.36,1) .18s both; }
@@ -37,7 +37,7 @@
       <text x="551" y="119">##### .####</text>
       <text x="551" y="134">#.... ##...</text>
       <text x="551" y="149">#.... #....</text>
-      <text x="551" y="164" fill="#C475FF">####. #....</text>
+      <text x="551" y="164">####. #....</text>
       <text x="551" y="179">#.... #....</text>
       <text x="551" y="194">#.... ##...</text>
       <text x="551" y="209">##### .####</text>
@@ -48,7 +48,6 @@
     </g>
   </g>
 
-  <text x="34" y="59" fill="#C875FF" font-family="Consolas, Liberation Mono, monospace" font-size="27" font-weight="700">@ErickCassoli</text>
   <g fill="#F1F1F1" font-family="Arial Black, Arial, sans-serif" font-weight="900" letter-spacing="-3">
     <text x="28" y="130" font-size="86">ERICK</text>
     <text x="26" y="211" font-size="96">CASSOLI</text>
